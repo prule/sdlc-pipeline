@@ -1,0 +1,10 @@
+# gitleaks config for this repo, read by the pre-commit secret scan and by
+# `gitleaks git`. Keeps gitleaks' default rules, and exempts files whose job
+# is to hold fake secrets.
+
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "Fake credentials planted on purpose to test the session report's redaction"
+paths = ['''^skills/session-report/selftest\.py$''']
