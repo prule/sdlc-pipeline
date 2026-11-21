@@ -1,0 +1,14 @@
+# betterleaks config for this repo, passed with --config by the pre-commit
+# secret scan (devvm-secret-scan) and by
+# `betterleaks git --config .betterleaks.toml`. Keeps the built-in rules, and
+# exempts files whose job is to hold fake secrets.
+
+# Global filter: returning true discards the finding. Top-level keys must
+# come before the [extend] table in TOML.
+# Fake credentials planted on purpose to test the session report's redaction.
+filter = '''
+attributes["path"] == "skills/session-report/selftest.py"
+'''
+
+[extend]
+useDefault = true
