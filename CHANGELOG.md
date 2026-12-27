@@ -3,6 +3,18 @@
 All notable changes to this plugin. Versions follow [semver](https://semver.org/); before 1.0, a
 change that requires projects to edit their profile bumps the minor version.
 
+## [0.10.1] — 2026-12-27
+
+The pipeline no longer needs the `/opsx:*` commands, which OpenSpec 2.x removes. Host projects need
+do nothing: OpenSpec 1.x installs the same `openspec-*` skills, unless `delivery` is set to `commands`.
+
+### Changed
+- The agents invoke OpenSpec's skills by name instead of through the `/opsx:*` commands:
+  `openspec-propose` (`architect`), `openspec-apply-change` (`junior-dev`, and `senior-dev` when
+  implementing) and `openspec-verify-change` (`qa`).
+- `init` checks for those skills, in the project or installed globally, and no longer looks for
+  `.claude/commands/opsx/`.
+
 ## [0.10.0] — 2026-11-12
 
 Session reports are safe to commit: secrets and personal data are redacted before anything is

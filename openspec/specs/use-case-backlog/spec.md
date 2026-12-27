@@ -103,7 +103,7 @@ archived becomes `built` and is ticked.
 
 #### Scenario: Change archived by hand
 - **WHEN** B-3 is `written` with a link to UC-004, and UC-004's change was archived with
-  `/opsx:archive` instead of `build-use-case`
+  `/openspec-archive-change` instead of `build-use-case`
 - **THEN** the re-run's diff ticks B-3 and marks it `built` with the change name
 
 #### Scenario: Re-run after two builds

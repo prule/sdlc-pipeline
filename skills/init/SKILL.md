@@ -11,10 +11,11 @@ live under `${CLAUDE_PLUGIN_ROOT}`.
 ## Steps
 
 1. **OpenSpec.** Check `openspec --version` and that `openspec/config.yaml` exists, and that the
-   OpenSpec skills are installed (`opsx:propose`, `opsx:apply`, `opsx:verify` and
-   `openspec-archive-change`, usually under `.claude/skills/` and `.claude/commands/opsx/`). If any is
-   missing, tell the user to install the CLI (`npm install -g @fission-ai/openspec`) and run
-   `openspec init` in the project, then stop — the pipeline cannot run without it.
+   OpenSpec skills are installed (`openspec-propose`, `openspec-apply-change`,
+   `openspec-verify-change` and `openspec-archive-change`, in the project's `.claude/skills/` or
+   installed globally in `~/.claude/skills/`). If any is missing, tell the user to
+   install the CLI (`npm install -g @fission-ai/openspec`) and run `openspec init` in the project,
+   then stop — the pipeline cannot run without it.
 
 2. **Profile.** If `.claude/sdlc-profile.md` does not exist, create it from
    `${CLAUDE_PLUGIN_ROOT}/templates/sdlc-profile.md`. Fill in what you can find out instead of leaving

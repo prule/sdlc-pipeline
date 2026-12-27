@@ -18,7 +18,7 @@ or the run passes `--senior` (`--junior` forces the junior dev). See
 ## Principle
 
 **OpenSpec owns the workflow mechanics; agents own judgment and standards.** Each agent calls the
-OpenSpec skill for its phase (`opsx:propose`, `opsx:apply`, `opsx:verify`) instead of re-implementing
+OpenSpec skill for its phase (`openspec-propose`, `openspec-apply-change`, `openspec-verify-change`) instead of re-implementing
 it, and adds what OpenSpec can't know: the project's standards, domain language and stack rules,
 which it reads from the profile, `CLAUDE.md`, `standards/` and `domain/`. See
 [domain-and-standards.md](domain-and-standards.md) for what those two folders should hold.
@@ -28,11 +28,11 @@ which it reads from the profile, `CLAUDE.md`, `standards/` and `domain/`. See
 | Agent | Can write? | Job | OpenSpec |
 |-------|-----------|-----|----------|
 | `use-case-writer` | use cases only | Rough idea → business use case (before the pipeline) | — |
-| `architect` | planning artifacts | Use case → proposal, design, spec delta, tasks | `opsx:propose` |
+| `architect` | planning artifacts | Use case → proposal, design, spec delta, tasks | `openspec-propose` |
 | `spec-reviewer` | no (read-only) | Plan gate: standards conformance + design and task quality | — |
-| `junior-dev` | yes | Implements the tasks (the default implementer) | `opsx:apply` |
-| `qa` | tests only | Every requirement has a useful test; runs the suite | `opsx:verify` |
-| `senior-dev` | yes (fixes directly) | Final code review; fixes findings, hands back design and scope calls. Implements the tasks when chosen as implementer | `opsx:apply` (when implementing) |
+| `junior-dev` | yes | Implements the tasks (the default implementer) | `openspec-apply-change` |
+| `qa` | tests only | Every requirement has a useful test; runs the suite | `openspec-verify-change` |
+| `senior-dev` | yes (fixes directly) | Final code review; fixes findings, hands back design and scope calls. Implements the tasks when chosen as implementer | `openspec-apply-change` (when implementing) |
 
 The `use-case-writer` agent drafts one use case in one shot and never edits `BACKLOG.md`. To write
 the next backlog entry and record it there, use `/sdlc-pipeline:write-use-case next`.
@@ -182,10 +182,10 @@ Use the sdlc-pipeline:senior-dev agent to review the diff for <change>
 Or drive OpenSpec directly, with no agents:
 
 ```
-/opsx:propose "<idea>"     # plan
-/opsx:apply <change>       # implement
-/opsx:verify <change>      # verify
-/opsx:archive <change>     # fold the spec delta into openspec/specs and archive the change
+/openspec-propose "<idea>"          # plan
+/openspec-apply-change <change>     # implement
+/openspec-verify-change <change>    # verify
+/openspec-archive-change <change>   # fold the spec delta into openspec/specs and archive the change
 ```
 
 OpenSpec cheat sheet: `openspec list`, `openspec show <change>`,

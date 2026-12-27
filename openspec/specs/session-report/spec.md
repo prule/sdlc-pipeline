@@ -157,8 +157,8 @@ listed. The summary file SHALL hold the same list under `skills`, one entry per 
 order, with the agent run's id for subagent calls.
 
 #### Scenario: Skills across the pipeline
-- **WHEN** you type `/sdlc-pipeline:build-use-case`, the architect calls `opsx:propose`, and the orchestrator calls `pr`
-- **THEN** the Skills used section shows `sdlc-pipeline:build-use-case` used by you, `opsx:propose` used by architect, and `pr` used by orchestrator
+- **WHEN** you type `/sdlc-pipeline:build-use-case`, the architect calls `openspec-propose`, and the orchestrator calls `pr`
+- **THEN** the Skills used section shows `sdlc-pipeline:build-use-case` used by you, `openspec-propose` used by architect, and `pr` used by orchestrator
 
 #### Scenario: Built-in command
 - **WHEN** you type `/clear`

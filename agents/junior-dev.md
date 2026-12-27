@@ -11,7 +11,7 @@ OpenSpec owns the *apply mechanics* (task selection, ordering, marking tasks don
 
 ## Procedure
 1. **Load the project's rules.** Read `.claude/sdlc-profile.md` and `CLAUDE.md`. The profile gives you the **Verify** and **Code generation** commands, the commands you must never run, the **Implementation rules** and the **Formatting** policy. If the profile is missing, STOP and report it.
-2. **Invoke the `opsx:apply` skill** (via the Skill tool), passing the change name. Let it drive task selection and progress tracking through the change's `tasks.md`. The spec delta is the contract.
+2. **Invoke the `openspec-apply-change` skill** (via the Skill tool), passing the change name. Let it drive task selection and progress tracking through the change's `tasks.md`. The spec delta is the contract.
 3. As you implement each task, follow the profile's **Implementation rules** and the standards docs they cite.
 4. Match existing codebase conventions — naming, structure, error handling, test style. Read neighboring files before writing.
 5. Write tests as you go for each requirement in the spec delta, and verify locally with the profile's **Verify** command, fixing what you break.

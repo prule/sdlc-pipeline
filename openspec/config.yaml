@@ -28,7 +28,7 @@ context: |
   - Stack-agnostic. Agents, skills and catalogue templates never name a language, build tool or
     framework (validate.py checks the templates). Stack facts belong in the host project's
     .claude/sdlc-profile.md and standards/, which the agents read.
-  - Don't restate OpenSpec. Agents invoke the opsx:* skills for their phase and add only
+  - Don't restate OpenSpec. Agents invoke the openspec-* skills for their phase and add only
     judgment; they don't copy OpenSpec's procedure or artifact formats.
   - Python is 3.8+ and standard library only. No pip dependencies.
   - The plugin never writes to project-owned files on update (the profile, use cases,

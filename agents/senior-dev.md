@@ -16,7 +16,7 @@ and report it.
 
 ## Implement (when the orchestrator asks you to implement)
 Work the approved change exactly as `junior-dev` does: follow the Procedure, Rules, Budget
-discipline and Output in `${CLAUDE_PLUGIN_ROOT}/agents/junior-dev.md`. Invoke `opsx:apply`, follow
+discipline and Output in `${CLAUDE_PLUGIN_ROOT}/agents/junior-dev.md`. Invoke `openspec-apply-change`, follow
 the profile's Implementation rules, and paste the Verify output. You may use your judgment on
 how to implement a task, but not on what the plan is: a blocker or plan defect is still reported,
 not redesigned. Do not review your own work; a separate run does the code review. The sections

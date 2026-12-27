@@ -45,7 +45,7 @@ by itself: *"Use the sdlc-pipeline:qa agent to verify add-product-search"*.
 
 - [Claude Code](https://code.claude.com) with plugin support.
 - The **OpenSpec CLI** (`npm install -g @fission-ai/openspec`), initialised in the project
-  (`openspec init`), so that `openspec/config.yaml` and the `opsx:*` / `openspec-*` skills exist.
+  (`openspec init`), so that `openspec/config.yaml` and the `openspec-*` skills exist.
 - **Python 3.8+** for the hooks and reports (standard library only).
 - Recommended: Matt Pocock's [skills plugin](https://github.com/mattpocock/skills)
   (`/plugin install mattpocock-skills@claude-plugins-official`) for the `grill-me` skill, which
