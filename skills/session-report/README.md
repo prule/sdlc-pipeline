@@ -114,7 +114,7 @@ object. Abridged:
   "fix_loops": [{"gate": "qa", "started_by": "toolu_…", "findings": ["Q1", "Q2"],
                  "fix_runs": ["toolu_…"], "recheck_run": "toolu_…",
                  "duration_s": 257.5, "tool_calls": 12, "tokens": {"…": 0}}],
-  "skills": [{"skill": "opsx:propose", "where": "architect", "run": "toolu_…",
+  "skills": [{"skill": "openspec-propose", "where": "architect", "run": "toolu_…",
               "ts": "2026-10-05T01:02:00Z", "args": "…"}],
   "notes": []
 }

@@ -53,7 +53,7 @@ the run SHALL use the agent they name.
 - **THEN** stage 3 spawns `junior-dev`
 
 ### Requirement: The senior dev implements to the same plan rules
-When spawned to implement, `senior-dev` SHALL work the change's `tasks.md` through `opsx:apply`,
+When spawned to implement, `senior-dev` SHALL work the change's `tasks.md` through `openspec-apply-change`,
 follow the profile's Implementation rules, and paste the Verify command's output. It SHALL stop and
 report a blocker or plan defect instead of changing the design. It SHALL return the same report as
 the junior dev: tasks done, files changed, Verify output and blockers.

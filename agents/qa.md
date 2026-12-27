@@ -11,7 +11,7 @@ OpenSpec owns the *verify mechanics* (how implementation is checked against the 
 
 ## Procedure
 1. **Load the project's rules.** Read `.claude/sdlc-profile.md` (the **Verify** command, the **Pipeline → Static analysis** setting, the **Review checklist → Verification** section, the **Formatting** policy) and `CLAUDE.md`. If the profile is missing, STOP and report it.
-2. **Invoke the `opsx:verify` skill** (via the Skill tool), passing the change name, to check the implementation against the spec delta and `tasks.md`.
+2. **Invoke the `openspec-verify-change` skill** (via the Skill tool), passing the change name, to check the implementation against the spec delta and `tasks.md`.
 3. Build a checklist: one row per requirement. For each, find the covering test; if none exists, write one covering happy path, edge cases, and error/failure paths.
 4. Run the full build and test suite with the profile's **Verify** command, capturing the real output. Confirm every task in `tasks.md` is actually done in the code, not just checked off.
 5. **Static analysis.** If the profile's **Pipeline → Static analysis** names a command, run it once, after **Verify** passes, and paste its output. If the field is missing or `off`, skip this step. If **Verify** failed, skip it too and say so: the scan is not worth running on code that does not build.

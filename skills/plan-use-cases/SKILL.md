@@ -56,7 +56,7 @@ The file's structure, the MVP-cut method and the entry format are set by
    - **Catch up statuses.** An entry with no link whose use case now exists becomes `written`. A
      `written` entry whose change is archived becomes `built` and is ticked. This catches work done
      outside the skills, such as a use case written by hand or a change archived with
-     `/opsx:archive`.
+     `/openspec-archive-change`.
    - **Add** entries for new PRD capabilities and for use cases that have no entry.
    - **Move or re-order** entries the user asks about, or that the PRD's changes call for.
    - Recount every section heading.
