@@ -62,14 +62,18 @@ context: |
 
 rules:
   proposal:
+    - Name the backlog item (B-n and outcome) the change delivers, and state what is out of scope.
     - Say which components change (agents, skills, hooks, scripts, templates, docs, manifests) and whether host projects must do anything (edit the profile, settings.json, re-run init).
     - State the semver bump and why.
   design:
     - For a prompt change to an agent or skill, quote the current wording and the replacement, and say what failure (from a retrospective or session report, if there is one) it fixes.
     - Explain how the change stays stack-agnostic and leaves OpenSpec's mechanics to OpenSpec.
   specs:
+    - Every "We know it's done when" check of the backlog item is covered by at least one scenario.
     - Write requirements as observable behaviour of the plugin in a host project (what an agent does, what a file contains, what a gate shows), not as prompt wording.
   tasks:
+    - End with a task to run Verify (`CLAUDE.md`), then a task to tick once the draft PR's CI checks are green.
+    - tasks.md never edits `BACKLOG.md`. A follow-up goes in the design and the retro; the process steps in `CLAUDE.md` set the item's status.
     - Include updating the affected docs (README.md, docs/*.md) and CHANGELOG.md.
     - Include bumping the version in plugin.json and marketplace.json when the change ships.
     - End with running python3 scripts/validate.py and claude plugin validate .; for a behaviour change, add a manual run in a host project with --plugin-dir and say what to check.
