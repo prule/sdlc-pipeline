@@ -4,6 +4,9 @@ schema: spec-driven
 skillsScope: project
 
 context: |
+  Conventions: follow the rules in `docs/rules/rules/` that `CLAUDE.md` loads. This
+  block adds only what is specific to this product.
+
   Product: sdlc-pipeline, a Claude Code plugin. It takes a business use case and turns it into
   reviewed, tested, archived code. A team of agents (architect, spec-reviewer, junior-dev, qa,
   senior-dev) does the work, and a human approves at two gates. OpenSpec owns the workflow
