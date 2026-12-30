@@ -1,5 +1,8 @@
 schema: spec-driven
 
+# Keep the OpenSpec skills in this repo; without this, `openspec update` may move them to the home folder.
+skillsScope: project
+
 context: |
   Product: sdlc-pipeline, a Claude Code plugin. It takes a business use case and turns it into
   reviewed, tested, archived code. A team of agents (architect, spec-reviewer, junior-dev, qa,
